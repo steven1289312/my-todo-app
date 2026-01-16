@@ -2,3 +2,5 @@
 1. Complete Git laboratory activity
 2. Study for upcoming exam
 3. Submit project documentation
+4. Review Git commands
+5. Practice GitHub workflow
